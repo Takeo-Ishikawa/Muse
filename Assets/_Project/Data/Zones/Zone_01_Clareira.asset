@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebb85e7f458907b7c8ec2573da2b29df, type: 3}
+  m_Name: Zone_01_Clareira
+  m_EditorClassIdentifier: 
+  zoneName: Clareira de Pedramole
+  zoneId: 1
+  paletteName: Floresta
+  backgroundColor: {r: 0.12, g: 0.25, b: 0.14, a: 1}
+  enemies:
+  - {fileID: 11400000, guid: 612a111116947d46984b7cba6dc2671e, type: 2}
+  - {fileID: 11400000, guid: e5b8c0c1efaea4361af553ce8778d811, type: 2}
+  - {fileID: 11400000, guid: 4d4d09f7d4334bfc8c458a0275b3a53a, type: 2}
+  - {fileID: 11400000, guid: 9ea71f6095175958d33b80e5eb92095f, type: 2}
+  - {fileID: 11400000, guid: 5b05fac08196de60d12aec06c801b706, type: 2}
+  - {fileID: 11400000, guid: 9bb32e44ea815ad4949d3ae91cc18bad, type: 2}
+  - {fileID: 11400000, guid: d9d9f708dbd73bf123ae990cc2bb7d6c, type: 2}
+  - {fileID: 11400000, guid: 28034dd2262e3341033a5c771bfebc4a, type: 2}
+  boss: {fileID: 11400000, guid: 8e46304e2f09bd4ebdb823e02b1e36b0, type: 2}
+  waveHpScale: 0.12
+  maxSimultaneous: 40
+  description: Zona 1 - MVP. Floresta circular, slimes, lobos, aldeoes e Bren. 15-20 min para concluir.

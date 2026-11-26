@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebb85e7f458907b7c8ec2573da2b29df, type: 3}
+  m_Name: Zone_02_Estrada
+  m_EditorClassIdentifier: 
+  zoneName: Estrada da Aldeia
+  zoneId: 2
+  paletteName: Aldeia
+  backgroundColor: {r: 0.35, g: 0.28, b: 0.15, a: 1}
+  enemies:
+  - {fileID: 11400000, guid: 9bb32e44ea815ad4949d3ae91cc18bad, type: 2}
+  - {fileID: 11400000, guid: d9d9f708dbd73bf123ae990cc2bb7d6c, type: 2}
+  - {fileID: 11400000, guid: 28034dd2262e3341033a5c771bfebc4a, type: 2}
+  - {fileID: 11400000, guid: 4d4d09f7d4334bfc8c458a0275b3a53a, type: 2}
+  boss: {fileID: 11400000, guid: 8e46304e2f09bd4ebdb823e02b1e36b0, type: 2}
+  waveHpScale: 0.12
+  maxSimultaneous: 40
+  description: Zona 2 - ESQUELETO no MVP. Mesma arena, paleta e spawns trocados via ZoneSO. Chefe a definir.
